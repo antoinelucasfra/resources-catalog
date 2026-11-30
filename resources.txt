@@ -1803,7 +1803,6 @@ type: "Website"
 link: "https://www.flutterbys.com.au/stats/tut/tut15.2.html"
 language: "R"
 category: "Statistics"
-description: ""
 ---
 ---
 title: "UMass Discriminant Analysis"
@@ -5679,6 +5678,7 @@ type: "Tool"
 link: "https://hughjonesd.shinyapps.io/rcheology/"
 language: "R"
 category: "Shiny"
+description: "Compare base and recommended R function interfaces across R versions."
 ---
 ---
 title: "Flow Field Art"
