@@ -817,6 +817,7 @@ type: "Website"
 link: "https://www.pythonfromtheverybeginning.com/"
 language: "Python"
 category: "Programming"
+description: "In Python from the Very Beginning John Whitington takes a no-prerequisites approach to teaching the basics of a modern general-purpose programming language."
 ---
 ---
 title: "Python Cheat Sheets"
@@ -1803,7 +1804,6 @@ type: "Website"
 link: "https://www.flutterbys.com.au/stats/tut/tut15.2.html"
 language: "R"
 category: "Statistics"
-description: ""
 ---
 ---
 title: "UMass Discriminant Analysis"
